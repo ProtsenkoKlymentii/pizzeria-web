@@ -10,7 +10,6 @@ import ua.kpi.model.dao.exception.DaoException;
 public abstract class DaoFactory {
     public abstract DaoConnection getConnection();
 
-    // Наші нові методи створення DAO замість користувачів та країн
     public abstract CustomerDao createCustomerDao(DaoConnection daoConnection);
     public abstract OrderDao createOrderDao(DaoConnection daoConnection);
 
